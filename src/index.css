@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Original color variables */
+  --primary-blue: #175d9c;
+  --primary-light: #e6f3ff;
+  --accent-teal: #43a1a2;
+  
+  /* Anxiety Center official brand colors */
+  --ac-primary-blue: #1E5F94;
+  --ac-primary-green: #56B28F;
+  --ac-secondary-blue: #8ABFE6;
+  --ac-text-dark: #2E384D;
+  --ac-accent-gold: #F7C663;
+  --ac-gray: #6D7A8C;
+}
+
+body {
+  @apply font-sans;
+  background-color: #fcfcfc;
+  color: #333333;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, rgba(30, 95, 148, 0.9) 0%, rgba(86, 178, 143, 0.85) 100%);
+}
+
+.feature-card-shadow {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.feature-card-shadow:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  transform: translateY(-3px);
+}
+
+/* Logo spacing guidelines */
+.logo-spacing {
+  padding: 1rem;
+  box-sizing: content-box;
+}
+
+/* Logo color variants */
+.logo-primary {
+  color: var(--ac-primary-blue);
+}
+
+.logo-secondary {
+  color: var(--ac-primary-green);
+}
+
+.logo-accent {
+  color: var(--ac-accent-gold);
+}

@@ -1,0 +1,234 @@
+/* 
+ * theCenter Support App Design System
+ * A modern, accessible, and cohesive design system for mental health and therapy applications
+ */
+
+:root {
+  /* Primary Brand Colors */
+  --primary-blue: #2A5B84;     /* Deep calming blue - primary brand color */
+  --primary-teal: #4A8D94;     /* Healing teal - secondary brand color */
+  --primary-slate: #465B73;    /* Slate blue - tertiary brand color */
+  
+  /* Accent Colors */
+  --accent-sky: #8ECAE6;       /* Sky blue - light accent */
+  --accent-mint: #A0D9B4;      /* Mint green - fresh, healing */
+  --accent-gold: #F8C56C;      /* Warm gold - positive, hopeful */
+  
+  /* Neutral Palette */
+  --neutral-900: #1C2533;      /* Nearly black - for high contrast text */
+  --neutral-800: #2E3A4D;      /* Dark blue-gray - for headings */
+  --neutral-700: #3E4C63;      /* Deep blue-gray - for body text */
+  --neutral-600: #57677E;      /* Blue-gray - for secondary text */
+  --neutral-500: #7B8598;      /* Medium blue-gray - for tertiary text */
+  --neutral-400: #A2ACBC;      /* Light blue-gray - for placeholders */
+  --neutral-300: #CDD3DF;      /* Very light blue-gray - for borders */
+  --neutral-200: #E4E8EF;      /* Lightest blue-gray - for backgrounds */
+  --neutral-100: #F2F4F8;      /* Nearly white blue tint - for cards */
+  --neutral-50: #F9FAFC;       /* White with hint of blue - for page backgrounds */
+  
+  /* Feedback Colors */
+  --success: #34A97B;          /* Green - success states */
+  --success-light: #E3F6EE;    /* Light green - success backgrounds */
+  --warning: #E89C3E;          /* Amber - warning states */
+  --warning-light: #FDF3E7;    /* Light amber - warning backgrounds */
+  --error: #D64045;            /* Red - error states */
+  --error-light: #FBEBEC;      /* Light red - error backgrounds */
+  --info: #3F8EBD;             /* Blue - info states */
+  --info-light: #E5F1F9;       /* Light blue - info backgrounds */
+  
+  /* Spacing System */
+  --space-2xs: 0.25rem;        /* 4px */
+  --space-xs: 0.5rem;          /* 8px */
+  --space-sm: 0.75rem;         /* 12px */
+  --space-md: 1rem;            /* 16px */
+  --space-lg: 1.5rem;          /* 24px */
+  --space-xl: 2rem;            /* 32px */
+  --space-2xl: 3rem;           /* 48px */
+  --space-3xl: 4rem;           /* 64px */
+  
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  --font-serif: 'Georgia', 'Times New Roman', serif;
+  
+  /* Font Sizes */
+  --text-xs: 0.75rem;          /* 12px */
+  --text-sm: 0.875rem;         /* 14px */
+  --text-base: 1rem;           /* 16px */
+  --text-md: 1.125rem;         /* 18px */
+  --text-lg: 1.25rem;          /* 20px */
+  --text-xl: 1.5rem;           /* 24px */
+  --text-2xl: 1.875rem;        /* 30px */
+  --text-3xl: 2.25rem;         /* 36px */
+  --text-4xl: 3rem;            /* 48px */
+  
+  /* Line Heights */
+  --leading-none: 1;
+  --leading-tight: 1.25;
+  --leading-snug: 1.375;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+  --leading-loose: 2;
+  
+  /* Font Weights */
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  
+  /* Border Radius */
+  --radius-sm: 0.25rem;        /* 4px */
+  --radius-md: 0.375rem;       /* 6px */
+  --radius-lg: 0.5rem;         /* 8px */
+  --radius-xl: 0.75rem;        /* 12px */
+  --radius-2xl: 1rem;          /* 16px */
+  --radius-full: 9999px;       /* Full round */
+  
+  /* Borders */
+  --border-thin: 1px;
+  --border-medium: 2px;
+  --border-thick: 4px;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  
+  /* Transitions */
+  --transition-fast: 150ms ease-in-out;
+  --transition-medium: 250ms ease-in-out;
+  --transition-slow: 350ms ease-in-out;
+  
+  /* Z-index Scale */
+  --z-0: 0;
+  --z-10: 10;
+  --z-20: 20;
+  --z-30: 30;
+  --z-40: 40;
+  --z-50: 50;
+  --z-auto: auto;
+  
+  /* Breakpoints (for reference) */
+  --screen-sm: 640px;
+  --screen-md: 768px; 
+  --screen-lg: 1024px;
+  --screen-xl: 1280px;
+  --screen-2xl: 1536px;
+}
+
+/* Base Component Styles */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--weight-medium);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xs) var(--space-lg);
+  transition: all var(--transition-medium);
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: var(--primary-blue);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #1E4E77;
+}
+
+.btn-secondary {
+  background-color: var(--primary-teal);
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #3F7A80;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: var(--border-thin) solid var(--neutral-300);
+  color: var(--neutral-700);
+}
+
+.btn-outline:hover {
+  background-color: var(--neutral-100);
+  border-color: var(--neutral-400);
+}
+
+.input {
+  width: 100%;
+  padding: var(--space-xs) var(--space-md);
+  border: var(--border-thin) solid var(--neutral-300);
+  border-radius: var(--radius-md);
+  background-color: white;
+  color: var(--neutral-800);
+  transition: all var(--transition-fast);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 3px rgba(42, 91, 132, 0.15);
+}
+
+.input::placeholder {
+  color: var(--neutral-400);
+}
+
+.card {
+  background-color: white;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.card-header {
+  padding: var(--space-lg);
+  border-bottom: var(--border-thin) solid var(--neutral-200);
+}
+
+.card-body {
+  padding: var(--space-lg);
+}
+
+.card-footer {
+  padding: var(--space-lg);
+  border-top: var(--border-thin) solid var(--neutral-200);
+}
+
+/* Utility Classes */
+.text-gradient {
+  background: linear-gradient(90deg, var(--primary-blue), var(--primary-teal));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.bg-gradient {
+  background: linear-gradient(135deg, var(--primary-blue), var(--primary-teal));
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, rgba(42, 91, 132, 0.95) 0%, rgba(74, 141, 148, 0.85) 100%);
+}
+
+/* Accessibility enhancements */
+@media (prefers-reduced-motion) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+.focus-ring {
+  outline: none;
+}
+
+.focus-ring:focus-visible {
+  outline: var(--border-medium) solid var(--primary-blue);
+  outline-offset: 2px;
+}
